@@ -1,0 +1,526 @@
+[
+  {
+    "source_relative": "runtime.py",
+    "path": "runtime.py",
+    "sha256": "27a098fa352be120794fb9e3c85c7ab243bfe0f85b27a535c79e9e2a3c780136",
+    "bytes": 5628
+  },
+  {
+    "source_relative": "run.py",
+    "path": "run.py",
+    "sha256": "15456bc6854fa519fa405826d0b8d73196ab814e988f5feb8e9d53d69f642045",
+    "bytes": 664
+  },
+  {
+    "source_relative": "viewer.py",
+    "path": "viewer.py",
+    "sha256": "2e626646932c7583c64884944d091a3fcc6c65653d1c94c805bf82d84f412dc3",
+    "bytes": 6481
+  },
+  {
+    "source_relative": "test_structure.py",
+    "path": "test_structure.py",
+    "sha256": "74e64e52b78f86bb5d1d20076be5d5fb4835b1c9a5cd629af37446c320304469",
+    "bytes": 2199
+  },
+  {
+    "source_relative": "verify_walking.py",
+    "path": "verify_walking.py",
+    "sha256": "b22c91bb05e4acd45af281e45dd338383c9811ed44e87139a8d3e5376735e305",
+    "bytes": 5624
+  },
+  {
+    "source_relative": "verify_restart.py",
+    "path": "verify_restart.py",
+    "sha256": "29ee2590fad0c89671eb6be8a9404ce1f3a9fe08561577289937cf8cef20e91c",
+    "bytes": 835
+  },
+  {
+    "source_relative": "model/blender_export.json",
+    "path": "model/blender_export.json",
+    "sha256": "887abbf9045699b041c97ec7b326de9add5ca418befd577bc9958cd3f6fc2b50",
+    "bytes": 1807302,
+    "original_sha256": "cd20be1d65bda6f49e60772281c6285fd241307e3c4a04f27ddfd334eece3317",
+    "transformation": "Replace local source_blend path with basename; no numeric geometry changed"
+  },
+  {
+    "source_relative": "model/scene.xml",
+    "path": "model/scene.xml",
+    "sha256": "7aace454b858eab5bf9f6559122703e069578d4327f79e2eb269bbffa81176d6",
+    "bytes": 1685073
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_0_2.obj",
+    "path": "model/assets/ankle_l_material_0_2.obj",
+    "sha256": "0d37ec6812acda8d9921de8a40913bbba556f9479369ef98f5b4fc8b9de8c738",
+    "bytes": 554119
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_1_2.obj",
+    "path": "model/assets/ankle_l_material_1_2.obj",
+    "sha256": "2dd27cff20930e4093ddc6b39e9c3c0bcd7f1d6200a71521713ba7ee751be3b4",
+    "bytes": 162409
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_2_2.obj",
+    "path": "model/assets/ankle_l_material_2_2.obj",
+    "sha256": "ddd34a3744aaece51c599a39c19b9d6761e27c513d3b7897ef1bfee459d6cdc2",
+    "bytes": 254542
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_3_2.obj",
+    "path": "model/assets/ankle_l_material_3_2.obj",
+    "sha256": "8707684325940419a637906c44c7191e250ff230655ae31274273617cc6b16e6",
+    "bytes": 325576
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_4_2.obj",
+    "path": "model/assets/ankle_l_material_4_2.obj",
+    "sha256": "fe88983a1ff098611e44d421812620fc1f3003d68754e5d271607868935199dd",
+    "bytes": 7290615
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_5_2.obj",
+    "path": "model/assets/ankle_l_material_5_2.obj",
+    "sha256": "e7e7c71b310222592e8596f770e5a0ac315b68cca3def5d5e3e0a12d27a025ae",
+    "bytes": 326550
+  },
+  {
+    "source_relative": "model/assets/ankle_l_material_6_2.obj",
+    "path": "model/assets/ankle_l_material_6_2.obj",
+    "sha256": "000621cc6540f5a95aea6b01fc3fd783edecf4f62345d29c353a127745db29cf",
+    "bytes": 162154
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_l_material_0_2.obj",
+    "path": "model/assets/ankle_roll_l_material_0_2.obj",
+    "sha256": "e23c1f68b9db1d481540728230981576303738fcdfe191800419b3af56e47b88",
+    "bytes": 965066
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_l_material_1_2.obj",
+    "path": "model/assets/ankle_roll_l_material_1_2.obj",
+    "sha256": "e83c41c99e8431d322840886ea710554f7d029084f6aaaabdd8c8c81b940242d",
+    "bytes": 734629
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_l_material_2_2.obj",
+    "path": "model/assets/ankle_roll_l_material_2_2.obj",
+    "sha256": "ddd34a3744aaece51c599a39c19b9d6761e27c513d3b7897ef1bfee459d6cdc2",
+    "bytes": 254542
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_l_material_3_2.obj",
+    "path": "model/assets/ankle_roll_l_material_3_2.obj",
+    "sha256": "8707684325940419a637906c44c7191e250ff230655ae31274273617cc6b16e6",
+    "bytes": 325576
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_l_material_4_2.obj",
+    "path": "model/assets/ankle_roll_l_material_4_2.obj",
+    "sha256": "fe88983a1ff098611e44d421812620fc1f3003d68754e5d271607868935199dd",
+    "bytes": 7290615
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_l_material_5_2.obj",
+    "path": "model/assets/ankle_roll_l_material_5_2.obj",
+    "sha256": "e7e7c71b310222592e8596f770e5a0ac315b68cca3def5d5e3e0a12d27a025ae",
+    "bytes": 326550
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_r_material_0_2.obj",
+    "path": "model/assets/ankle_roll_r_material_0_2.obj",
+    "sha256": "0636adbbc91dc20ebbef580e87bb895ae6aec749c47a3bb2d61d8aab93318090",
+    "bytes": 965066
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_r_material_1_2.obj",
+    "path": "model/assets/ankle_roll_r_material_1_2.obj",
+    "sha256": "2f945265a51a28c02773afb8a71e42cb5e95ff68b55e941922a8e6d0077f414d",
+    "bytes": 734623
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_r_material_2_2.obj",
+    "path": "model/assets/ankle_roll_r_material_2_2.obj",
+    "sha256": "edb69813406231c495421444c39b033a280bd68ad78a659e8bce02474e9a0495",
+    "bytes": 254734
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_r_material_3_2.obj",
+    "path": "model/assets/ankle_roll_r_material_3_2.obj",
+    "sha256": "05a71c46570a99dde56329127672803c5907bdab1aef4cbdae4aa9a448ab4bec",
+    "bytes": 325576
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_r_material_4_2.obj",
+    "path": "model/assets/ankle_roll_r_material_4_2.obj",
+    "sha256": "182721dfaf56b38a022b354a919d01fdeaf689823e9dc5a040960fe114696abb",
+    "bytes": 7290607
+  },
+  {
+    "source_relative": "model/assets/ankle_roll_r_material_5_2.obj",
+    "path": "model/assets/ankle_roll_r_material_5_2.obj",
+    "sha256": "8f00d3cea283a0a92ef785e8b9dbad0a3765e2f56ab3a2ffe754074dfc8a4f01",
+    "bytes": 326550
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_0_2.obj",
+    "path": "model/assets/ankle_r_material_0_2.obj",
+    "sha256": "2aa58de81088f7747e2586580c1cccd173dcf565943b6ae7cabe92f4f1454719",
+    "bytes": 554119
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_1_2.obj",
+    "path": "model/assets/ankle_r_material_1_2.obj",
+    "sha256": "43fc78a017dec9a65a83e524134dd1c7d12f5e58c9c319fa17fa9cb4c0b1d11a",
+    "bytes": 162409
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_2_2.obj",
+    "path": "model/assets/ankle_r_material_2_2.obj",
+    "sha256": "edb69813406231c495421444c39b033a280bd68ad78a659e8bce02474e9a0495",
+    "bytes": 254734
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_3_2.obj",
+    "path": "model/assets/ankle_r_material_3_2.obj",
+    "sha256": "05a71c46570a99dde56329127672803c5907bdab1aef4cbdae4aa9a448ab4bec",
+    "bytes": 325576
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_4_2.obj",
+    "path": "model/assets/ankle_r_material_4_2.obj",
+    "sha256": "182721dfaf56b38a022b354a919d01fdeaf689823e9dc5a040960fe114696abb",
+    "bytes": 7290607
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_5_2.obj",
+    "path": "model/assets/ankle_r_material_5_2.obj",
+    "sha256": "8f00d3cea283a0a92ef785e8b9dbad0a3765e2f56ab3a2ffe754074dfc8a4f01",
+    "bytes": 326550
+  },
+  {
+    "source_relative": "model/assets/ankle_r_material_6_2.obj",
+    "path": "model/assets/ankle_r_material_6_2.obj",
+    "sha256": "f0f5f74e95ffe2fc3bbcd16a7e5196e1c66eca7534f7042b63a910b724ee4903",
+    "bytes": 162154
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_0_2.obj",
+    "path": "model/assets/head_pitch_material_0_2.obj",
+    "sha256": "84d0c3d82a1f3a819dbd5306efafb532c5d211480d5251f8226c3d31d395c134",
+    "bytes": 1075722
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_1_2.obj",
+    "path": "model/assets/head_pitch_material_1_2.obj",
+    "sha256": "47a6749408dc95ce3a8da5ded3d5f06da03b812266977e81697cb00635901bb6",
+    "bytes": 493225
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_2_1.obj",
+    "path": "model/assets/head_pitch_material_2_1.obj",
+    "sha256": "7cf8556fc71d10bad7ffe6088790611b08953f2dda7d57dd4230412c18f1ec79",
+    "bytes": 301180
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_2_2.obj",
+    "path": "model/assets/head_pitch_material_2_2.obj",
+    "sha256": "ab2120866bc43586d579828f2f4d18f2f588d8a146b47e97ce64e4a67f6b0d3c",
+    "bytes": 672549
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_3_2.obj",
+    "path": "model/assets/head_pitch_material_3_2.obj",
+    "sha256": "f24bd977ed2003cbdb4bedc19068c092b9dc33b20ef2a3929ab5685a357ab5ff",
+    "bytes": 145597
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_5_1.obj",
+    "path": "model/assets/head_pitch_material_5_1.obj",
+    "sha256": "db09082663ab89f7f45f77b22a3f65fe7cf4742ce1fe7b67a607713312aeaff2",
+    "bytes": 182023
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_5_2.obj",
+    "path": "model/assets/head_pitch_material_5_2.obj",
+    "sha256": "243a1d3e25a908a992d19721cb5e681610e58745e71acac4cc344df68acd5579",
+    "bytes": 808619
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_6_1.obj",
+    "path": "model/assets/head_pitch_material_6_1.obj",
+    "sha256": "86adf7733e878cad096cbdf40ce9b3dcd51a516ff3113312bf98fb8c702d23e8",
+    "bytes": 276853
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_7_2.obj",
+    "path": "model/assets/head_pitch_material_7_2.obj",
+    "sha256": "9711b4e3dd2d8d48ae2d2cd8fd52b0bc4b6489679f54fab70429a1cdaa6af227",
+    "bytes": 470091
+  },
+  {
+    "source_relative": "model/assets/head_pitch_material_8_2.obj",
+    "path": "model/assets/head_pitch_material_8_2.obj",
+    "sha256": "b9d4f6a9b099ec4ff6177d1bbe58dd441d17c793748366d8b1655acc3622f3af",
+    "bytes": 327960
+  },
+  {
+    "source_relative": "model/assets/hip_l_material_0_2.obj",
+    "path": "model/assets/hip_l_material_0_2.obj",
+    "sha256": "3195035e94be063841ab1e80c5cda164bbfbf271f3573020ea23f5ee81cb8f39",
+    "bytes": 556994
+  },
+  {
+    "source_relative": "model/assets/hip_l_material_1_2.obj",
+    "path": "model/assets/hip_l_material_1_2.obj",
+    "sha256": "65e5581bab489132b583889b36cd9a41e9f582a5b8679562d3954d1e5c340a4a",
+    "bytes": 873773
+  },
+  {
+    "source_relative": "model/assets/hip_l_material_2_2.obj",
+    "path": "model/assets/hip_l_material_2_2.obj",
+    "sha256": "ddf615153eb19afc20ab440e686dd8c691e83b480075df3a18f0d1bca8677652",
+    "bytes": 565000
+  },
+  {
+    "source_relative": "model/assets/hip_l_material_5_2.obj",
+    "path": "model/assets/hip_l_material_5_2.obj",
+    "sha256": "be6e1e295786a4a77ac74dcdd4328aeed0a5e19e450edb7c4bf8aa0824a022ff",
+    "bytes": 271046
+  },
+  {
+    "source_relative": "model/assets/hip_l_material_6_2.obj",
+    "path": "model/assets/hip_l_material_6_2.obj",
+    "sha256": "be5d0bf98d20965f2407b6f8e9b4232de713abe32c32a032a1b765c143cf5344",
+    "bytes": 270299
+  },
+  {
+    "source_relative": "model/assets/hip_roll_l_material_0_2.obj",
+    "path": "model/assets/hip_roll_l_material_0_2.obj",
+    "sha256": "5e5634450119f19ecbf83485a0e123e873bab2393d6b2fdb4ce7f7006381588b",
+    "bytes": 395057
+  },
+  {
+    "source_relative": "model/assets/hip_roll_l_material_1_2.obj",
+    "path": "model/assets/hip_roll_l_material_1_2.obj",
+    "sha256": "629305531dc77d6b83279b21e234ada54938ba4b472be6589c96f2a7b15713a4",
+    "bytes": 217864
+  },
+  {
+    "source_relative": "model/assets/hip_roll_r_material_0_2.obj",
+    "path": "model/assets/hip_roll_r_material_0_2.obj",
+    "sha256": "427085ff129c6379ce6cd8fa8b2adebc9ec6b84729c08ad8ca2b3a82ca4317ae",
+    "bytes": 395053
+  },
+  {
+    "source_relative": "model/assets/hip_roll_r_material_1_2.obj",
+    "path": "model/assets/hip_roll_r_material_1_2.obj",
+    "sha256": "0a5496b76e5772997a3d73675db86fe09aa0e16f4728e7aea3d23c21ec3d7147",
+    "bytes": 217862
+  },
+  {
+    "source_relative": "model/assets/hip_r_material_0_2.obj",
+    "path": "model/assets/hip_r_material_0_2.obj",
+    "sha256": "86fa0e7a4d887d47eccc12efac3c37bf6729bd1c4b745fb73608628ba95402b1",
+    "bytes": 557890
+  },
+  {
+    "source_relative": "model/assets/hip_r_material_1_2.obj",
+    "path": "model/assets/hip_r_material_1_2.obj",
+    "sha256": "ae35c5a4f9d79942084eeb9ea7d47f22da71171266183ed16f9037c44ab0156e",
+    "bytes": 872274
+  },
+  {
+    "source_relative": "model/assets/hip_r_material_2_2.obj",
+    "path": "model/assets/hip_r_material_2_2.obj",
+    "sha256": "2c32e5d7d897a785294888a1185a7b01065fbac9105c32d520da457d9de621c8",
+    "bytes": 564904
+  },
+  {
+    "source_relative": "model/assets/hip_r_material_5_2.obj",
+    "path": "model/assets/hip_r_material_5_2.obj",
+    "sha256": "c9816e7a17d3603f59a4c1dc2e50e48c74477cf7252825ce604a16b0d1a41059",
+    "bytes": 272138
+  },
+  {
+    "source_relative": "model/assets/hip_r_material_6_2.obj",
+    "path": "model/assets/hip_r_material_6_2.obj",
+    "sha256": "b988770e4cca0ff95b065ab3a88bba00af86bb786789223dfb17d10fa678f7be",
+    "bytes": 271719
+  },
+  {
+    "source_relative": "model/assets/knee_l_material_0_2.obj",
+    "path": "model/assets/knee_l_material_0_2.obj",
+    "sha256": "4907b459deefa056acd9157b2cb73cf6ce7b37c2d94615ebde18ba4fc9ad3909",
+    "bytes": 556915
+  },
+  {
+    "source_relative": "model/assets/knee_l_material_1_2.obj",
+    "path": "model/assets/knee_l_material_1_2.obj",
+    "sha256": "2dcda3efd0d999e318e02c9f1bbc917d1374351d71e6b02ef25d6db29c7b449d",
+    "bytes": 837119
+  },
+  {
+    "source_relative": "model/assets/knee_l_material_2_2.obj",
+    "path": "model/assets/knee_l_material_2_2.obj",
+    "sha256": "2c41d4229248a5e66b1a7e1f6a95de94b663ca97af9e689e6fda8c8d713f87eb",
+    "bytes": 258431
+  },
+  {
+    "source_relative": "model/assets/knee_l_material_5_2.obj",
+    "path": "model/assets/knee_l_material_5_2.obj",
+    "sha256": "bc48fed84557d868d9e78753fe83e64e89299c92e119e6195797658a8120cc83",
+    "bytes": 364307
+  },
+  {
+    "source_relative": "model/assets/knee_r_material_0_2.obj",
+    "path": "model/assets/knee_r_material_0_2.obj",
+    "sha256": "bde5058069791d0e1f702a67ac1a19d16c566c30dbfd772e24ef6d7fd118b4a1",
+    "bytes": 557827
+  },
+  {
+    "source_relative": "model/assets/knee_r_material_1_2.obj",
+    "path": "model/assets/knee_r_material_1_2.obj",
+    "sha256": "89af7e727e0d13187bcf871ee91bf40560af5dd5dc287c525d66e537bf596f46",
+    "bytes": 835699
+  },
+  {
+    "source_relative": "model/assets/knee_r_material_2_2.obj",
+    "path": "model/assets/knee_r_material_2_2.obj",
+    "sha256": "99461b0c600aba071177b31dc8c3364ed44ba5d49767de3f4d459dba7c9ab8a0",
+    "bytes": 259519
+  },
+  {
+    "source_relative": "model/assets/knee_r_material_5_2.obj",
+    "path": "model/assets/knee_r_material_5_2.obj",
+    "sha256": "043df087151957c5ebb7f2ec774a52f9bbcd60fa962f7af1a9df8d6b146a919b",
+    "bytes": 366010
+  },
+  {
+    "source_relative": "model/assets/loop_material_1_2.obj",
+    "path": "model/assets/loop_material_1_2.obj",
+    "sha256": "db034761ff3513b25543727b3e83a8cb82281d8c61fe878497b8eb378ab9dcb8",
+    "bytes": 72441
+  },
+  {
+    "source_relative": "model/assets/loop_material_6_2.obj",
+    "path": "model/assets/loop_material_6_2.obj",
+    "sha256": "4c9e59d3acb2364f36516fc65ff6eae090c6ee1ec14785fc1751a9a4e3a49222",
+    "bytes": 161848
+  },
+  {
+    "source_relative": "model/assets/neck_fold_material_0_2.obj",
+    "path": "model/assets/neck_fold_material_0_2.obj",
+    "sha256": "7ef79e3059068dfe088de0cf1ee36326335306a60c293d6478dd2b81100cc0f0",
+    "bytes": 900673
+  },
+  {
+    "source_relative": "model/assets/neck_fold_material_1_2.obj",
+    "path": "model/assets/neck_fold_material_1_2.obj",
+    "sha256": "9a1f9c83026112776b07aac57da092fb43f76c2b4d94e58d65c6f8c87fea173e",
+    "bytes": 1593862
+  },
+  {
+    "source_relative": "model/assets/neck_fold_material_2_2.obj",
+    "path": "model/assets/neck_fold_material_2_2.obj",
+    "sha256": "04b11287175fae9e363415977f22c35bcc5aa5b0b40cc953a2ff9909861181d0",
+    "bytes": 299356
+  },
+  {
+    "source_relative": "model/assets/pelvis_material_0_2.obj",
+    "path": "model/assets/pelvis_material_0_2.obj",
+    "sha256": "3c81f6d61a4a191ed28f0ed08612327b2af373090f6e614a6e235dea4268185a",
+    "bytes": 328558
+  },
+  {
+    "source_relative": "model/assets/pelvis_material_1_2.obj",
+    "path": "model/assets/pelvis_material_1_2.obj",
+    "sha256": "b457789d73412d3cf83c817e73836975299d0e829649a598319ba0f021b233de",
+    "bytes": 326930
+  },
+  {
+    "source_relative": "model/assets/pelvis_material_6_2.obj",
+    "path": "model/assets/pelvis_material_6_2.obj",
+    "sha256": "404aaa260409e3382d805f24701b6edc5448b06c2e9430a15b7ca041d68ec597",
+    "bytes": 327006
+  },
+  {
+    "source_relative": "model/assets/torso_pitch_material_0_2.obj",
+    "path": "model/assets/torso_pitch_material_0_2.obj",
+    "sha256": "640af60b31def03601c1ea4cf23cefdef7bdfc7e7cf923b10075c4dbfd1ddc91",
+    "bytes": 216797
+  },
+  {
+    "source_relative": "model/assets/torso_pitch_material_1_2.obj",
+    "path": "model/assets/torso_pitch_material_1_2.obj",
+    "sha256": "5feec2eef5891ae6fea18d12418ca7c5fc14efc7d2750775128ac7767503d518",
+    "bytes": 375060
+  },
+  {
+    "source_relative": "model/assets/torso_pitch_material_2_2.obj",
+    "path": "model/assets/torso_pitch_material_2_2.obj",
+    "sha256": "38bcc0b4233de7bae187676767563c75c43e3e4ccacb0bee90a7774c05f667d1",
+    "bytes": 217961
+  },
+  {
+    "source_relative": "model/assets/torso_pitch_material_5_1.obj",
+    "path": "model/assets/torso_pitch_material_5_1.obj",
+    "sha256": "13e7ed3c5fc2e130dbf01552864e5d41180d0dfd7616f60b2902226ff9b8da8c",
+    "bytes": 141155
+  },
+  {
+    "source_relative": "model/assets/torso_pitch_material_6_1.obj",
+    "path": "model/assets/torso_pitch_material_6_1.obj",
+    "sha256": "02c4570dcec78022522451509db16dc02553daac7607f0a62d7981ceaa7ea055",
+    "bytes": 71398
+  },
+  {
+    "source_relative": "model/assets/torso_pitch_material_9_2.obj",
+    "path": "model/assets/torso_pitch_material_9_2.obj",
+    "sha256": "3c09120b6af7d9089aef41de1fb91912f884612fc5fbe1b78c7cc32da3dbb0b3",
+    "bytes": 232174
+  },
+  {
+    "source_relative": "artifacts/walking_report.json",
+    "path": "evidence/historical/walking_report.json",
+    "sha256": "6a270861ffbc5a988a37d5360cf98eb315c6e8d941d89b6455b6aae5d9113a4e",
+    "bytes": 8401
+  },
+  {
+    "source_relative": "artifacts/restart_report.json",
+    "path": "evidence/historical/restart_report.json",
+    "sha256": "79eda5c7f5ed9230dcb6c8663318686e02fcec12c9646494c1f22302267d02e8",
+    "bytes": 626
+  },
+  {
+    "source_relative": "artifacts/baseline_diagnosis.json",
+    "path": "evidence/historical/baseline_diagnosis.json",
+    "sha256": "a73b591ac8a406baea46aec5a9aa367a443ec34e39071286955fa56780fecde1",
+    "bytes": 792
+  },
+  {
+    "source_relative": "artifacts/walking_physics.mp4",
+    "path": "evidence/historical/walking_physics.mp4",
+    "sha256": "08c3580f761b7cb21a1893c06f8452a7cdf742875e29b0124b6b02fc460b65bf",
+    "bytes": 955407
+  },
+  {
+    "source_relative": "artifacts/walking_sequence.png",
+    "path": "evidence/historical/walking_sequence.png",
+    "sha256": "219890335012b0c490491061f8fa147a47a639011e5b647a94bb69c8ecfe9e20",
+    "bytes": 394114
+  },
+  {
+    "source_relative": "artifacts/walking_structure.png",
+    "path": "evidence/historical/walking_structure.png",
+    "sha256": "5483f5c863a2815627bb6fe4ef820017ca8ba9c5ca4403f97ba4f94cc9ce42c6",
+    "bytes": 2264564
+  },
+  {
+    "source_relative": "README.md",
+    "path": "docs/HISTORICAL_README.md",
+    "sha256": "adb611c0b5e3ace48aac5ae37955ef2b58a475d8a5868a62384630d65273ac81",
+    "bytes": 4516
+  }
+]

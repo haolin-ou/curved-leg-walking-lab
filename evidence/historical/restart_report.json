@@ -1,0 +1,28 @@
+[
+  {
+    "direction": 1,
+    "displacement_m": [
+      0.11927472661853486,
+      -0.0005714563754996886,
+      -0.013813082845125058
+    ],
+    "min_upright": 0.9988789625000187,
+    "final_speed": 1.27892031022199e-05,
+    "stage": "idle",
+    "peak_arena_bytes": 139428,
+    "passed": true
+  },
+  {
+    "direction": -1,
+    "displacement_m": [
+      -0.1273166861590038,
+      0.0010447127606257594,
+      -1.6887917706764899e-06
+    ],
+    "min_upright": 0.998723742826584,
+    "final_speed": 5.0639851175782303e-05,
+    "stage": "idle",
+    "peak_arena_bytes": 139428,
+    "passed": true
+  }
+]
