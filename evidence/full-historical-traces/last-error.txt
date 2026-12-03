@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<walking-project>/run.py", line 10, in <module>
+    sim=WalkingSimulation()
+        ^^^^^^^^^^^^^^^^^^^
+  File "<walking-project>/runtime.py", line 15, in __init__
+    self.data=mujoco.MjData(self.model);self.plan=mujoco.MjData(self.model)
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+mujoco.FatalError: Could not allocate memory

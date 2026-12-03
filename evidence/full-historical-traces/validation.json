@@ -1,0 +1,117 @@
+{
+  "verified_files": 13,
+  "records": [
+    {
+      "scenario": "standing",
+      "trace_samples": 460,
+      "pose_samples": 575,
+      "trace_time_s": [
+        2.0099999999998897,
+        24.960000000007522
+      ],
+      "pose_time_s": [
+        2.0099999999998897,
+        24.970000000007534
+      ],
+      "qpos_width": 21,
+      "first_to_last_recorded_displacement_m": [
+        -2.2976695913308498e-08,
+        -9.72574563713898e-08,
+        -3.07507438956911e-09
+      ],
+      "minimum_recorded_uprightness": 0.9999952088834684,
+      "maximum_recorded_absolute_torque": 0.09461177184155496,
+      "recorded_penetration_entries": 0
+    },
+    {
+      "scenario": "forward",
+      "trace_samples": 1160,
+      "pose_samples": 1450,
+      "trace_time_s": [
+        2.0099999999998897,
+        59.95999999995096
+      ],
+      "pose_time_s": [
+        2.0099999999998897,
+        59.969999999950936
+      ],
+      "qpos_width": 21,
+      "first_to_last_recorded_displacement_m": [
+        0.2955097202920591,
+        0.0032867476503316327,
+        -0.013670090067797097
+      ],
+      "minimum_recorded_uprightness": 0.9988795527903838,
+      "maximum_recorded_absolute_torque": 0.6427113527049393,
+      "recorded_penetration_entries": 0
+    },
+    {
+      "scenario": "backward",
+      "trace_samples": 900,
+      "pose_samples": 1125,
+      "trace_time_s": [
+        2.0099999999998897,
+        46.95999999998126
+      ],
+      "pose_time_s": [
+        2.0099999999998897,
+        46.96999999998123
+      ],
+      "qpos_width": 21,
+      "first_to_last_recorded_displacement_m": [
+        -0.23457152183417943,
+        -0.004599068224299621,
+        -0.013670014810814785
+      ],
+      "minimum_recorded_uprightness": 0.9986809073638829,
+      "maximum_recorded_absolute_torque": 0.6081337358999903,
+      "recorded_penetration_entries": 0
+    },
+    {
+      "scenario": "slow",
+      "trace_samples": 800,
+      "pose_samples": 1000,
+      "trace_time_s": [
+        2.0099999999998897,
+        41.95999999999291
+      ],
+      "pose_time_s": [
+        2.0099999999998897,
+        41.969999999992886
+      ],
+      "qpos_width": 21,
+      "first_to_last_recorded_displacement_m": [
+        0.2083394075292548,
+        -0.0010176354685665818,
+        -0.013667095908799914
+      ],
+      "minimum_recorded_uprightness": 0.9984239004394158,
+      "maximum_recorded_absolute_torque": 0.632821910006788,
+      "recorded_penetration_entries": 0
+    },
+    {
+      "scenario": "stiff",
+      "trace_samples": 800,
+      "pose_samples": 1000,
+      "trace_time_s": [
+        2.0099999999998897,
+        41.95999999999291
+      ],
+      "pose_time_s": [
+        2.0099999999998897,
+        41.969999999992886
+      ],
+      "qpos_width": 21,
+      "first_to_last_recorded_displacement_m": [
+        0.1721610336483147,
+        0.004266038867029765,
+        -0.013589909903527209
+      ],
+      "minimum_recorded_uprightness": 0.9981450466818181,
+      "maximum_recorded_absolute_torque": 0.9102810370045447,
+      "recorded_penetration_entries": 0
+    }
+  ],
+  "physics_rerun": false,
+  "scope": "Stored sample consistency; trace and pose streams may have different time ranges. Displacement is between retained endpoints, not necessarily the original trial origin."
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "path": "viewer_checked.png",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/viewer_checked.png",
+    "source_sha256": "4bc45c2e64aab927f143284702991134d0763c3c43dc4b8f57677500183347e1",
+    "published_sha256": "4bc45c2e64aab927f143284702991134d0763c3c43dc4b8f57677500183347e1",
+    "bytes": 242622,
+    "dimensions": [
+      1280,
+      850
+    ]
+  }
+]

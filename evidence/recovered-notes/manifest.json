@@ -1,0 +1,42 @@
+[
+  {
+    "path": "blender_concept__README.txt",
+    "archive_entry": "Portfolio/robot-simulation/blender_concept/README.md",
+    "source_sha256": "481a6bf10aab2b49deaba4d744c8a89aee311ff8770f26faef4b84eb0e745aa8",
+    "published_sha256": "4f1744880aa25ee5c17a1996625ff83235696604f956cf7ab8c5f46454d5417a",
+    "bytes": 1368,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "curved_sim__artifacts__build.log",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/build.log",
+    "source_sha256": "ab319885677ed7be14d7279b6dc8f5f1b1f6c944f73886aadcafd5532f0fcb12",
+    "published_sha256": "3a537652984e2de7350f3442567ccb626e0707dada0e9edfaf0a0258bbc469e6",
+    "bytes": 1209,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "curved_sim__artifacts__export.log",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/export.log",
+    "source_sha256": "fd60af117307023ee26df0293a24786508ec7cd2996938447e9a7190efeb3bc5",
+    "published_sha256": "3cf5fc6cf246b50f10cd9696dc3ed2a983d9ba0d699a159f6b86326d3969fdcc",
+    "bytes": 210,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  },
+  {
+    "path": "curved_sim__artifacts__motion.log",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/motion.log",
+    "source_sha256": "d74be265ccdd33afad583487a026ff9595c93343a1e223a8c5dd4d10debe943c",
+    "published_sha256": "dcbaa9cc6a27ec070dcb06a58c1b3cdf1045818a504a715755e04a3458f27133",
+    "bytes": 3624,
+    "changes": [
+      "Normalized line endings; private source prefix redacted where present; Markdown stored as historical text"
+    ]
+  }
+]

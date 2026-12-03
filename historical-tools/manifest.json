@@ -1,0 +1,265 @@
+[
+  {
+    "path": "artifacts/diagnostic_sources/build_prototype.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/build_prototype.py",
+    "source_sha256": "05a98f31e73b9975177037db181166b480db33a0920510d0090eb24de2fe9053",
+    "published_sha256": "0648284d5bd811defe023046b99453ad2973b54e80d632ba84b4416e7d5c9b5a",
+    "bytes": 1588,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/check_stance.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/check_stance.py",
+    "source_sha256": "896e6d668abca614a61e124e4df31bdafe5d4604bdb72d026561b0940e054ed9",
+    "published_sha256": "13c4b828a050497a04871030752adb33bb12d5216fad2e57d809e2236a7d9975",
+    "bytes": 655,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/detail.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/detail.py",
+    "source_sha256": "405b2d917511e237a8982aa0fb36e10cdf18ad819a35bc578a42433dff3074f1",
+    "published_sha256": "c4846bbef12a568bfa558779465f9df68cfb33710863ef66c879cb0cc6fd87d5",
+    "bytes": 538,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/diagnose_baseline.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/diagnose_baseline.py",
+    "source_sha256": "9be70aeb2a09d3742e54fe2f76781e5c870d67069cb8c064277859abd4de9b55",
+    "published_sha256": "107e3f8b4ec1795e8ec078f431fa315147760dc9a49cb5ad3551be1e48f9121f",
+    "bytes": 1285,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/finalize_control.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/finalize_control.py",
+    "source_sha256": "1b566762e349599777a206a3717607418499a2371b1bbe5c1cc669f5007b72a7",
+    "published_sha256": "d945b689632e41dd69908f604f65013603c27386d22c8aba696183e7ce6e0ac5",
+    "bytes": 2523,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/one_pose.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/one_pose.py",
+    "source_sha256": "c386e71adebb6ebe77e2923dbe3b9d59bdd2070bd38f89395aa6b6357858ab8c",
+    "published_sha256": "b276f66e316e38d6cab3d6e28435ab1df3dbdf116d5eb7d5ade21522debeb38c",
+    "bytes": 725,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/prepare_export.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/prepare_export.py",
+    "source_sha256": "d19f6f83c77fb818e4ba96867df707136e11d4d578b2c941515f7bf49efb9f99",
+    "published_sha256": "bbc9bdd3ff48aa125324bfb24c106f283769e682fad34063fdb88b79a3f4567c",
+    "bytes": 1793,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/prepare_viewer.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/prepare_viewer.py",
+    "source_sha256": "c16e47740bde117d208d3fca93076cfa527fcf66dce7af15a2acf9e88071558b",
+    "published_sha256": "6397ea1694544b5c2f21844f73749418e1529040cb3c66c41564f4c75e5d0ac8",
+    "bytes": 2127,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/probe.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/probe.py",
+    "source_sha256": "ec4054abb549a477716c82d50b3df45980c61f10d810d349167a69783455aad8",
+    "published_sha256": "3618c2a158a536d924eff688f29df6a4bc06e578337c7412fa466d1c95101b51",
+    "bytes": 735,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/probe_slow.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/probe_slow.py",
+    "source_sha256": "a0a533731cc9565bbf9cb094cdfa5447e6c8f311d32f808fda07ef50995e6ac0",
+    "published_sha256": "38a268085e930d2afc5acfe5f5ac224a63fdaa1ac72cd1517a1c3af08a5f43bf",
+    "bytes": 358,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/probe_stiff.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/probe_stiff.py",
+    "source_sha256": "f21570349b60ceb96e0f0e0f4ee4e73b21d91c1cced7d3c2d403f6f0db95723e",
+    "published_sha256": "5bec620b4e13d29e190f0383a83f0783f4c6489cdba604b5c4f9a723a96640c4",
+    "bytes": 394,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/stats.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/stats.py",
+    "source_sha256": "6088f90b1eba37a01558fdecb813070d2a0471578e6042733b1c1058d6ab7d24",
+    "published_sha256": "8381b516527c3cef7c7948123adfcedcd61cff4390d6b46d9f537e9462a1eb11",
+    "bytes": 248,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/diagnostic_sources/update_metadata.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/diagnostic_sources/update_metadata.py",
+    "source_sha256": "dfafd49cb3aabaa892da326cc80bd36ec37f28ba5cd8217cd6beecfb963a17dd",
+    "published_sha256": "0e8babd42b9c6925acc99ec284d730727cbb8cf5b2eb15dfc77d39a3979fe384",
+    "bytes": 1010,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/model_build.log",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/model_build.log",
+    "source_sha256": "0261f3379cdd7b9c98b97c4e49e4671cbe71708a253693adfaa58137fb12cbe8",
+    "published_sha256": "9d4d6b5e772fd86cfce74cd073267178bde9deb22e8d74f3f9fd5b9f7b81b0c2",
+    "bytes": 1310,
+    "changes": [
+      "Private project prefix replaced",
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/replay_verification.json",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/replay_verification.json",
+    "source_sha256": "4c31fca0871d7488b2d30e69a2f3a76b275ccc382ac444c6a68968af7c285a57",
+    "published_sha256": "245c5bf08b26e8a43a51f4a60ed1eed2a774678dca1858cba7c1af6c40c95980",
+    "bytes": 87,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/slow.log",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/slow.log",
+    "source_sha256": "fd23da0d842b4c9449fe25ee56c87cfdd9f00742b69483dc35c26b7897a29462",
+    "published_sha256": "249c8255c2584ed6aaf0c22f3ccc57e3c48bbe00c8a64c922178a19677d5e4c8",
+    "bytes": 1992,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/stiff.log",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/stiff.log",
+    "source_sha256": "88a9c8802ea794cdf07307b17390c5da359b02f2970ae7314dd0d42bd15de6a5",
+    "published_sha256": "e0bd230e8c23c67e2bf582e985b6c48dc77af81f04ed790b823355e4fc1b7e1c",
+    "bytes": 2485,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/verification.log",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/verification.log",
+    "source_sha256": "900eed47aa34a2e8633b1a273610dc8901d53752620ec65adf8f220d1e112876",
+    "published_sha256": "81617f128117b7d1aecc4b88df2c59e4c69435159228e1c71da27c9bb2ee92de",
+    "bytes": 5806,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "artifacts/video_encode.log",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/artifacts/video_encode.log",
+    "source_sha256": "29aedce82dc5db1419eb943b51e272729ccc500e8a818e573701824489dd217a",
+    "published_sha256": "aab8df6f83298fcc21d98d27a4ed7c4d5ddbdebb50b2f5315996f1a6d518deaf",
+    "bytes": 5095,
+    "changes": [
+      "Private project prefix replaced",
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "build_blender.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/build_blender.py",
+    "source_sha256": "54241ab98dd3f7a9c5aa6112f3ec42c91d35fd77357600980ee51e935cf34696",
+    "published_sha256": "f8a3e0294467fb926dd6b20737650205c0e3dbdbb037226e6cacfc5070b7f9e4",
+    "bytes": 3690,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "build_model.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/build_model.py",
+    "source_sha256": "c979255b8ed90478d79b25050d0d396bde501302862f060ac38a93df6d1c6d93",
+    "published_sha256": "ccb93bc39b0f60023c02468557927a13f204a2b7fdc0cf4ca414d758837efe0d",
+    "bytes": 7053,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "export_blender.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/export_blender.py",
+    "source_sha256": "029627cc106f6728130e01ae59cf0632102b7ecc5aa1ba52a65c077d366ab59f",
+    "published_sha256": "7b46d3f3d8062ccc6977ee2cc9b6183c4432865aba8ca189b8d4e95bcdaa5c7e",
+    "bytes": 5386,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "model/model_info.json",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/model/model_info.json",
+    "source_sha256": "d6fbda20bebb86c4ffcec4f194430bd06fc92c9998264ff8375976e7a8c86443",
+    "published_sha256": "809a9cec88cbd6608268f69332d349c54bc1fbb11a7b0c8b485e23206cb9aa3a",
+    "bytes": 1439,
+    "changes": [
+      "Absolute path value replaced with basename",
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "prepare_replay.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/prepare_replay.py",
+    "source_sha256": "14934bef5c4c8a8d070a07d7aad2006c246fe0e01770e88f501519dfcfb229c2",
+    "published_sha256": "9be8bcdc9f1daf81571905e4b72dbb67dbe5b8998e5aca92a9d9ea1942122e28",
+    "bytes": 579,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "render_walking.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/render_walking.py",
+    "source_sha256": "6b853e3a59545c8ad1394443521168d19ecc466b703d2179b953585ee511fb7e",
+    "published_sha256": "9d10da97002aacdfa17c976ca45c684de55716f74d284f5e8277bc7a1e002214",
+    "bytes": 2715,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  },
+  {
+    "path": "replay_in_blender.py",
+    "archive_entry": "Portfolio/robot-simulation/walking_robot/replay_in_blender.py",
+    "source_sha256": "ab4dd22c4e2b0569295e19c97b244322550019c1c1f8acbae88595b8f2598a45",
+    "published_sha256": "7121e69eef53ccf990eccd29165c3c55e63c6810f477a0396a66d20b1d7fffad",
+    "bytes": 2628,
+    "changes": [
+      "Normalized UTF-8 and line endings; JSON formatting when applicable"
+    ]
+  }
+]

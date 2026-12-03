@@ -75,3 +75,14 @@ python experiments/early-curved/test_integration.py
 All four original integration tests passed on 2026-12-03. The original six-scenario `verify_motion.py` was also rerun with its output directory redirected outside the repository to preserve the historical records. All report values exactly matched the historical JSON: standing, the permissive short forward trial, crouching and unfolding met their original criteria; **folding and rolling still failed**. See [fresh motion results](evidence/current/early-curved-motion.json) and [validation details](evidence/current/early-curved-validation.json). A passing short forward trial does not overturn the leg-rank and foot-clearance limitations described above.
 
 To repeat the motion trials, copy `experiments/early-curved/` into a scratch directory, then run `python verify_motion.py` inside that copy; it writes `artifacts/`. Inspect the six `passed` fields: the original script returns a successful process exit even when an action fails. The original README inside this snapshot is historical documentation. Interactive viewing and rebuilding from Blender have not been revalidated; the exporter expects the original sibling Blender source layout. This recovered prebuilt runtime is separate from the improved 14-actuator walking controller.
+
+## Recovered traces and construction history
+
+These recovered files extend the historical evidence archive. Their checks verify preserved artifacts; they do not establish new hardware, training or full-scene simulation results. Existing failures and reproduction limits remain applicable.
+
+- [Full historical traces and allocation failure](evidence/full-historical-traces/README.md)
+- [Historical construction tools](historical-tools/README.md)
+
+[Historical project gallery](evidence/historical-gallery/README.md) preserves original inspection and viewer screenshots with their evidence limits.
+
+[Recovered historical notes and logs](evidence/recovered-notes/README.md) distinguishes original recorded claims from current validation.
