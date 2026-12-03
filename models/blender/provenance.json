@@ -1,0 +1,43 @@
+{
+  "archive": "portfolio-all-found-2026-11-25.zip",
+  "models": [
+    {
+      "file": "walking_physics_replay.blend",
+      "source_sha256": "cd3bea813b8f2663cef6d24dbe74df078644d255963e5e0cfe7b01d0932f7df9",
+      "published_sha256": "1acca2decbcf89fbc03457cb9e48d37a4a3b64f7a17b14dc7080000f0e836cd4",
+      "bytes": 468124,
+      "contents": {
+        "objects": 444,
+        "scenes": 1,
+        "actions": 16
+      },
+      "private_text_lines_replaced": 0,
+      "changes": [
+        "Render output paths made scene-relative",
+        "Text auto-execution disabled",
+        "Saved with Blender compression"
+      ],
+      "reopened": true,
+      "new_physics_or_render_run": false
+    },
+    {
+      "file": "walking_robot.blend",
+      "source_sha256": "392bfdbc693a79ff5f1d84ea883ebfecfda35ac47ce05bf785ddb277794db88a",
+      "published_sha256": "eda55848fe9a838cd6fa945110138e56f81de136d6d261ed46e63bf64cf3d07e",
+      "bytes": 333730,
+      "contents": {
+        "objects": 444,
+        "scenes": 1,
+        "actions": 0
+      },
+      "private_text_lines_replaced": 0,
+      "changes": [
+        "Render output paths made scene-relative",
+        "Text auto-execution disabled",
+        "Saved with Blender compression"
+      ],
+      "reopened": true,
+      "new_physics_or_render_run": false
+    }
+  ]
+}
