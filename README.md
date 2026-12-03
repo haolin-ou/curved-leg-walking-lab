@@ -53,3 +53,11 @@ This is separate from [Microduck Gait Lab](https://github.com/haolin-ou/microduc
 ## Recovered Blender source and historical replay
 
 `models/blender/walking_robot.blend` and `walking_physics_replay.blend` were recovered from the original archive. Both reopened in Blender 4.5.4 LTS after making render paths relative and using native compression. Each retains 444 objects; the replay retains 16 actions. The scene text identifies it as a historical physics replay; this recovery is not a new dynamics run. Existing simulation validation elsewhere in this repository remains separately documented. Source and published hashes are in `models/blender/provenance.json`. No packed reference images or linked external libraries were found.
+
+## Earlier curved-leg trial: retained failures
+
+The [early baseline evidence](evidence/early-curved-baseline/) preserves the preceding 10-actuator trial, separately from the revised walking model above. Its historical short-test criteria marked standing, a six-second forward trial, crouching and unfolding as passed; folding and a full roll failed. The roll reached only 31.94 degrees and recorded ankle/torso penetrations. The short forward trial displaced about 6.76 cm forward and 2.21 cm sideways; its permissive historical pass flag is not evidence of normal, robust walking. The later rank/foot-clearance diagnosis remains relevant.
+
+![Historical early folding pose](evidence/early-curved-baseline/simulation_fold.png)
+
+All six stored traces, their report, three historical screenshots and the original measurement script are retained unchanged with archive hashes. Run `python evidence/early-curved-baseline/verify_recorded_metrics.py` to check hashes and recompute 10 stored metrics for each scenario (60 comparisons). These checks passed on 2026-12-03. They do not rerun dynamics or establish hardware performance. The archived `verify_motion.py` documents measurement criteria and requires its original `curved_sim` runtime/model; it is not an entry point for the revised model in this repository. Displacement and final velocity cannot be independently recovered exactly from the stored samples alone and are quoted from the original report.

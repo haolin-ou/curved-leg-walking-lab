@@ -1,0 +1,79 @@
+[
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/motion_report.json",
+    "file": "motion_report.json",
+    "sha256": "1a2e540d8538e02ba09744bfe6be1b098924a1635e1c67c8f6522b7546c04646",
+    "bytes": 5068,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/standing_trace.json",
+    "file": "standing_trace.json",
+    "sha256": "4ebaeaeacdff25784a509d43b4c991e5cdd9a284efa49c3183f7b1cd7ff335f1",
+    "bytes": 236932,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/walking_trial_trace.json",
+    "file": "walking_trial_trace.json",
+    "sha256": "3adb0a4559912a54dc48f6d582550d7141c2c09b6b94cadcafe3fbcefe26b166",
+    "bytes": 138637,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/crouch_trace.json",
+    "file": "crouch_trace.json",
+    "sha256": "c8a330373e2087d5b4011276681cf3c4bc572bcca95ac604bf6391bb5fd804c8",
+    "bytes": 88949,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/fold_trace.json",
+    "file": "fold_trace.json",
+    "sha256": "a56d34aafa4835fb44c608ed102ccd12f9b5f8422ef51fbcfdee3fb2e151da08",
+    "bytes": 108221,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/unfold_trace.json",
+    "file": "unfold_trace.json",
+    "sha256": "33eea765c3a90eb4d9785297ddabefe1411c3bfea61091206861cbe567da1f78",
+    "bytes": 113833,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/roll_trial_trace.json",
+    "file": "roll_trial_trace.json",
+    "sha256": "5f375d3e90271791460856e6e921b66ca966bb64c55c099d020f2b8701f846fe",
+    "bytes": 128443,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/simulation_standing.png",
+    "file": "simulation_standing.png",
+    "sha256": "006262b15899264ed7333814ec151940a7154811daaec46f37fa85e1d46a486e",
+    "bytes": 256900,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/simulation_crouch.png",
+    "file": "simulation_crouch.png",
+    "sha256": "67f2aba1559a3e1b3fde2fb689bc6a1c7025a1ec5aab511a2e23cc7fcd2c0974",
+    "bytes": 247392,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/simulation_fold.png",
+    "file": "simulation_fold.png",
+    "sha256": "662dbd254ef2d3b1d1d0c8e099729e35d623b47da5a1b96323d97a414ec0604a",
+    "bytes": 236712,
+    "modified": false
+  },
+  {
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/verify_motion.py",
+    "file": "verify_motion.py",
+    "sha256": "407186cbc345c93f287f464f4cbb23f097fa94591968e498d6245770e10b6ea1",
+    "bytes": 4222,
+    "modified": false
+  }
+]
