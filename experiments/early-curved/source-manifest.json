@@ -1,0 +1,606 @@
+[
+  {
+    "file": "artifacts/crouch_trace.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/crouch_trace.json",
+    "source_sha256": "c8a330373e2087d5b4011276681cf3c4bc572bcca95ac604bf6391bb5fd804c8",
+    "published_sha256": "c8a330373e2087d5b4011276681cf3c4bc572bcca95ac604bf6391bb5fd804c8",
+    "bytes": 88949,
+    "changes": []
+  },
+  {
+    "file": "artifacts/fold_trace.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/fold_trace.json",
+    "source_sha256": "a56d34aafa4835fb44c608ed102ccd12f9b5f8422ef51fbcfdee3fb2e151da08",
+    "published_sha256": "a56d34aafa4835fb44c608ed102ccd12f9b5f8422ef51fbcfdee3fb2e151da08",
+    "bytes": 108221,
+    "changes": []
+  },
+  {
+    "file": "artifacts/motion_report.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/motion_report.json",
+    "source_sha256": "1a2e540d8538e02ba09744bfe6be1b098924a1635e1c67c8f6522b7546c04646",
+    "published_sha256": "1a2e540d8538e02ba09744bfe6be1b098924a1635e1c67c8f6522b7546c04646",
+    "bytes": 5068,
+    "changes": []
+  },
+  {
+    "file": "artifacts/roll_trial_trace.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/roll_trial_trace.json",
+    "source_sha256": "5f375d3e90271791460856e6e921b66ca966bb64c55c099d020f2b8701f846fe",
+    "published_sha256": "5f375d3e90271791460856e6e921b66ca966bb64c55c099d020f2b8701f846fe",
+    "bytes": 128443,
+    "changes": []
+  },
+  {
+    "file": "artifacts/simulation_crouch.png",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/simulation_crouch.png",
+    "source_sha256": "67f2aba1559a3e1b3fde2fb689bc6a1c7025a1ec5aab511a2e23cc7fcd2c0974",
+    "published_sha256": "67f2aba1559a3e1b3fde2fb689bc6a1c7025a1ec5aab511a2e23cc7fcd2c0974",
+    "bytes": 247392,
+    "changes": []
+  },
+  {
+    "file": "artifacts/simulation_fold.png",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/simulation_fold.png",
+    "source_sha256": "662dbd254ef2d3b1d1d0c8e099729e35d623b47da5a1b96323d97a414ec0604a",
+    "published_sha256": "662dbd254ef2d3b1d1d0c8e099729e35d623b47da5a1b96323d97a414ec0604a",
+    "bytes": 236712,
+    "changes": []
+  },
+  {
+    "file": "artifacts/simulation_standing.png",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/simulation_standing.png",
+    "source_sha256": "006262b15899264ed7333814ec151940a7154811daaec46f37fa85e1d46a486e",
+    "published_sha256": "006262b15899264ed7333814ec151940a7154811daaec46f37fa85e1d46a486e",
+    "bytes": 256900,
+    "changes": []
+  },
+  {
+    "file": "artifacts/standing_trace.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/standing_trace.json",
+    "source_sha256": "4ebaeaeacdff25784a509d43b4c991e5cdd9a284efa49c3183f7b1cd7ff335f1",
+    "published_sha256": "4ebaeaeacdff25784a509d43b4c991e5cdd9a284efa49c3183f7b1cd7ff335f1",
+    "bytes": 236932,
+    "changes": []
+  },
+  {
+    "file": "artifacts/unfold_trace.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/unfold_trace.json",
+    "source_sha256": "33eea765c3a90eb4d9785297ddabefe1411c3bfea61091206861cbe567da1f78",
+    "published_sha256": "33eea765c3a90eb4d9785297ddabefe1411c3bfea61091206861cbe567da1f78",
+    "bytes": 113833,
+    "changes": []
+  },
+  {
+    "file": "artifacts/viewer_checked.png",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/viewer_checked.png",
+    "source_sha256": "7007888bfb210bea9f0fff748d18e7d9ca05946fe4a8f981c21fb81972e228f6",
+    "published_sha256": "7007888bfb210bea9f0fff748d18e7d9ca05946fe4a8f981c21fb81972e228f6",
+    "bytes": 238584,
+    "changes": []
+  },
+  {
+    "file": "artifacts/walking_trial_trace.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/artifacts/walking_trial_trace.json",
+    "source_sha256": "3adb0a4559912a54dc48f6d582550d7141c2c09b6b94cadcafe3fbcefe26b166",
+    "published_sha256": "3adb0a4559912a54dc48f6d582550d7141c2c09b6b94cadcafe3fbcefe26b166",
+    "bytes": 138637,
+    "changes": []
+  },
+  {
+    "file": "build_model.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/build_model.py",
+    "source_sha256": "acd89f0cee1a60f17c41957e212a0eee629a402d73b3df1b3f84613a9fe150d8",
+    "published_sha256": "acd89f0cee1a60f17c41957e212a0eee629a402d73b3df1b3f84613a9fe150d8",
+    "bytes": 6684,
+    "changes": []
+  },
+  {
+    "file": "export_blender.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/export_blender.py",
+    "source_sha256": "ba57d4d0374ab65f241e6c0859db35cef6ea580fc3315086fcca577aef9cbd5d",
+    "published_sha256": "ba57d4d0374ab65f241e6c0859db35cef6ea580fc3315086fcca577aef9cbd5d",
+    "bytes": 5322,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_l_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_l_material_0_2.obj",
+    "source_sha256": "0d37ec6812acda8d9921de8a40913bbba556f9479369ef98f5b4fc8b9de8c738",
+    "published_sha256": "0d37ec6812acda8d9921de8a40913bbba556f9479369ef98f5b4fc8b9de8c738",
+    "bytes": 554119,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_l_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_l_material_1_2.obj",
+    "source_sha256": "97bf0ea73eb4769f52fffff850f8a2a5d53f630ed8529465d3e9a65e80dce898",
+    "published_sha256": "97bf0ea73eb4769f52fffff850f8a2a5d53f630ed8529465d3e9a65e80dce898",
+    "bytes": 580238,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_l_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_l_material_2_2.obj",
+    "source_sha256": "ddd34a3744aaece51c599a39c19b9d6761e27c513d3b7897ef1bfee459d6cdc2",
+    "published_sha256": "ddd34a3744aaece51c599a39c19b9d6761e27c513d3b7897ef1bfee459d6cdc2",
+    "bytes": 254542,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_l_material_3_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_l_material_3_2.obj",
+    "source_sha256": "8707684325940419a637906c44c7191e250ff230655ae31274273617cc6b16e6",
+    "published_sha256": "8707684325940419a637906c44c7191e250ff230655ae31274273617cc6b16e6",
+    "bytes": 325576,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_l_material_4_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_l_material_4_2.obj",
+    "source_sha256": "fe88983a1ff098611e44d421812620fc1f3003d68754e5d271607868935199dd",
+    "published_sha256": "fe88983a1ff098611e44d421812620fc1f3003d68754e5d271607868935199dd",
+    "bytes": 7290615,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_l_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_l_material_5_2.obj",
+    "source_sha256": "e7e7c71b310222592e8596f770e5a0ac315b68cca3def5d5e3e0a12d27a025ae",
+    "published_sha256": "e7e7c71b310222592e8596f770e5a0ac315b68cca3def5d5e3e0a12d27a025ae",
+    "bytes": 326550,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_r_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_r_material_0_2.obj",
+    "source_sha256": "2aa58de81088f7747e2586580c1cccd173dcf565943b6ae7cabe92f4f1454719",
+    "published_sha256": "2aa58de81088f7747e2586580c1cccd173dcf565943b6ae7cabe92f4f1454719",
+    "bytes": 554119,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_r_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_r_material_1_2.obj",
+    "source_sha256": "564257eb420c05b80dd4c69f33613a984d05158a697c140147036daeef920a84",
+    "published_sha256": "564257eb420c05b80dd4c69f33613a984d05158a697c140147036daeef920a84",
+    "bytes": 580238,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_r_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_r_material_2_2.obj",
+    "source_sha256": "edb69813406231c495421444c39b033a280bd68ad78a659e8bce02474e9a0495",
+    "published_sha256": "edb69813406231c495421444c39b033a280bd68ad78a659e8bce02474e9a0495",
+    "bytes": 254734,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_r_material_3_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_r_material_3_2.obj",
+    "source_sha256": "05a71c46570a99dde56329127672803c5907bdab1aef4cbdae4aa9a448ab4bec",
+    "published_sha256": "05a71c46570a99dde56329127672803c5907bdab1aef4cbdae4aa9a448ab4bec",
+    "bytes": 325576,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_r_material_4_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_r_material_4_2.obj",
+    "source_sha256": "182721dfaf56b38a022b354a919d01fdeaf689823e9dc5a040960fe114696abb",
+    "published_sha256": "182721dfaf56b38a022b354a919d01fdeaf689823e9dc5a040960fe114696abb",
+    "bytes": 7290607,
+    "changes": []
+  },
+  {
+    "file": "model/assets/ankle_r_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/ankle_r_material_5_2.obj",
+    "source_sha256": "8f00d3cea283a0a92ef785e8b9dbad0a3765e2f56ab3a2ffe754074dfc8a4f01",
+    "published_sha256": "8f00d3cea283a0a92ef785e8b9dbad0a3765e2f56ab3a2ffe754074dfc8a4f01",
+    "bytes": 326550,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_0_2.obj",
+    "source_sha256": "84d0c3d82a1f3a819dbd5306efafb532c5d211480d5251f8226c3d31d395c134",
+    "published_sha256": "84d0c3d82a1f3a819dbd5306efafb532c5d211480d5251f8226c3d31d395c134",
+    "bytes": 1075722,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_1_2.obj",
+    "source_sha256": "47a6749408dc95ce3a8da5ded3d5f06da03b812266977e81697cb00635901bb6",
+    "published_sha256": "47a6749408dc95ce3a8da5ded3d5f06da03b812266977e81697cb00635901bb6",
+    "bytes": 493225,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_2_1.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_2_1.obj",
+    "source_sha256": "7cf8556fc71d10bad7ffe6088790611b08953f2dda7d57dd4230412c18f1ec79",
+    "published_sha256": "7cf8556fc71d10bad7ffe6088790611b08953f2dda7d57dd4230412c18f1ec79",
+    "bytes": 301180,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_2_2.obj",
+    "source_sha256": "ab2120866bc43586d579828f2f4d18f2f588d8a146b47e97ce64e4a67f6b0d3c",
+    "published_sha256": "ab2120866bc43586d579828f2f4d18f2f588d8a146b47e97ce64e4a67f6b0d3c",
+    "bytes": 672549,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_3_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_3_2.obj",
+    "source_sha256": "f24bd977ed2003cbdb4bedc19068c092b9dc33b20ef2a3929ab5685a357ab5ff",
+    "published_sha256": "f24bd977ed2003cbdb4bedc19068c092b9dc33b20ef2a3929ab5685a357ab5ff",
+    "bytes": 145597,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_5_1.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_5_1.obj",
+    "source_sha256": "db09082663ab89f7f45f77b22a3f65fe7cf4742ce1fe7b67a607713312aeaff2",
+    "published_sha256": "db09082663ab89f7f45f77b22a3f65fe7cf4742ce1fe7b67a607713312aeaff2",
+    "bytes": 182023,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_5_2.obj",
+    "source_sha256": "243a1d3e25a908a992d19721cb5e681610e58745e71acac4cc344df68acd5579",
+    "published_sha256": "243a1d3e25a908a992d19721cb5e681610e58745e71acac4cc344df68acd5579",
+    "bytes": 808619,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_6_1.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_6_1.obj",
+    "source_sha256": "86adf7733e878cad096cbdf40ce9b3dcd51a516ff3113312bf98fb8c702d23e8",
+    "published_sha256": "86adf7733e878cad096cbdf40ce9b3dcd51a516ff3113312bf98fb8c702d23e8",
+    "bytes": 276853,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_7_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_7_2.obj",
+    "source_sha256": "9711b4e3dd2d8d48ae2d2cd8fd52b0bc4b6489679f54fab70429a1cdaa6af227",
+    "published_sha256": "9711b4e3dd2d8d48ae2d2cd8fd52b0bc4b6489679f54fab70429a1cdaa6af227",
+    "bytes": 470091,
+    "changes": []
+  },
+  {
+    "file": "model/assets/head_pitch_material_8_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/head_pitch_material_8_2.obj",
+    "source_sha256": "b9d4f6a9b099ec4ff6177d1bbe58dd441d17c793748366d8b1655acc3622f3af",
+    "published_sha256": "b9d4f6a9b099ec4ff6177d1bbe58dd441d17c793748366d8b1655acc3622f3af",
+    "bytes": 327960,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_l_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_l_material_0_2.obj",
+    "source_sha256": "3195035e94be063841ab1e80c5cda164bbfbf271f3573020ea23f5ee81cb8f39",
+    "published_sha256": "3195035e94be063841ab1e80c5cda164bbfbf271f3573020ea23f5ee81cb8f39",
+    "bytes": 556994,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_l_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_l_material_1_2.obj",
+    "source_sha256": "65e5581bab489132b583889b36cd9a41e9f582a5b8679562d3954d1e5c340a4a",
+    "published_sha256": "65e5581bab489132b583889b36cd9a41e9f582a5b8679562d3954d1e5c340a4a",
+    "bytes": 873773,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_l_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_l_material_2_2.obj",
+    "source_sha256": "ddf615153eb19afc20ab440e686dd8c691e83b480075df3a18f0d1bca8677652",
+    "published_sha256": "ddf615153eb19afc20ab440e686dd8c691e83b480075df3a18f0d1bca8677652",
+    "bytes": 565000,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_l_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_l_material_5_2.obj",
+    "source_sha256": "be6e1e295786a4a77ac74dcdd4328aeed0a5e19e450edb7c4bf8aa0824a022ff",
+    "published_sha256": "be6e1e295786a4a77ac74dcdd4328aeed0a5e19e450edb7c4bf8aa0824a022ff",
+    "bytes": 271046,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_l_material_6_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_l_material_6_2.obj",
+    "source_sha256": "be5d0bf98d20965f2407b6f8e9b4232de713abe32c32a032a1b765c143cf5344",
+    "published_sha256": "be5d0bf98d20965f2407b6f8e9b4232de713abe32c32a032a1b765c143cf5344",
+    "bytes": 270299,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_r_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_r_material_0_2.obj",
+    "source_sha256": "86fa0e7a4d887d47eccc12efac3c37bf6729bd1c4b745fb73608628ba95402b1",
+    "published_sha256": "86fa0e7a4d887d47eccc12efac3c37bf6729bd1c4b745fb73608628ba95402b1",
+    "bytes": 557890,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_r_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_r_material_1_2.obj",
+    "source_sha256": "ae35c5a4f9d79942084eeb9ea7d47f22da71171266183ed16f9037c44ab0156e",
+    "published_sha256": "ae35c5a4f9d79942084eeb9ea7d47f22da71171266183ed16f9037c44ab0156e",
+    "bytes": 872274,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_r_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_r_material_2_2.obj",
+    "source_sha256": "2c32e5d7d897a785294888a1185a7b01065fbac9105c32d520da457d9de621c8",
+    "published_sha256": "2c32e5d7d897a785294888a1185a7b01065fbac9105c32d520da457d9de621c8",
+    "bytes": 564904,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_r_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_r_material_5_2.obj",
+    "source_sha256": "c9816e7a17d3603f59a4c1dc2e50e48c74477cf7252825ce604a16b0d1a41059",
+    "published_sha256": "c9816e7a17d3603f59a4c1dc2e50e48c74477cf7252825ce604a16b0d1a41059",
+    "bytes": 272138,
+    "changes": []
+  },
+  {
+    "file": "model/assets/hip_r_material_6_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/hip_r_material_6_2.obj",
+    "source_sha256": "b988770e4cca0ff95b065ab3a88bba00af86bb786789223dfb17d10fa678f7be",
+    "published_sha256": "b988770e4cca0ff95b065ab3a88bba00af86bb786789223dfb17d10fa678f7be",
+    "bytes": 271719,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_l_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_l_material_0_2.obj",
+    "source_sha256": "4907b459deefa056acd9157b2cb73cf6ce7b37c2d94615ebde18ba4fc9ad3909",
+    "published_sha256": "4907b459deefa056acd9157b2cb73cf6ce7b37c2d94615ebde18ba4fc9ad3909",
+    "bytes": 556915,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_l_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_l_material_1_2.obj",
+    "source_sha256": "2dcda3efd0d999e318e02c9f1bbc917d1374351d71e6b02ef25d6db29c7b449d",
+    "published_sha256": "2dcda3efd0d999e318e02c9f1bbc917d1374351d71e6b02ef25d6db29c7b449d",
+    "bytes": 837119,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_l_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_l_material_2_2.obj",
+    "source_sha256": "2c41d4229248a5e66b1a7e1f6a95de94b663ca97af9e689e6fda8c8d713f87eb",
+    "published_sha256": "2c41d4229248a5e66b1a7e1f6a95de94b663ca97af9e689e6fda8c8d713f87eb",
+    "bytes": 258431,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_l_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_l_material_5_2.obj",
+    "source_sha256": "bc48fed84557d868d9e78753fe83e64e89299c92e119e6195797658a8120cc83",
+    "published_sha256": "bc48fed84557d868d9e78753fe83e64e89299c92e119e6195797658a8120cc83",
+    "bytes": 364307,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_r_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_r_material_0_2.obj",
+    "source_sha256": "bde5058069791d0e1f702a67ac1a19d16c566c30dbfd772e24ef6d7fd118b4a1",
+    "published_sha256": "bde5058069791d0e1f702a67ac1a19d16c566c30dbfd772e24ef6d7fd118b4a1",
+    "bytes": 557827,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_r_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_r_material_1_2.obj",
+    "source_sha256": "89af7e727e0d13187bcf871ee91bf40560af5dd5dc287c525d66e537bf596f46",
+    "published_sha256": "89af7e727e0d13187bcf871ee91bf40560af5dd5dc287c525d66e537bf596f46",
+    "bytes": 835699,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_r_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_r_material_2_2.obj",
+    "source_sha256": "99461b0c600aba071177b31dc8c3364ed44ba5d49767de3f4d459dba7c9ab8a0",
+    "published_sha256": "99461b0c600aba071177b31dc8c3364ed44ba5d49767de3f4d459dba7c9ab8a0",
+    "bytes": 259519,
+    "changes": []
+  },
+  {
+    "file": "model/assets/knee_r_material_5_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/knee_r_material_5_2.obj",
+    "source_sha256": "043df087151957c5ebb7f2ec774a52f9bbcd60fa962f7af1a9df8d6b146a919b",
+    "published_sha256": "043df087151957c5ebb7f2ec774a52f9bbcd60fa962f7af1a9df8d6b146a919b",
+    "bytes": 366010,
+    "changes": []
+  },
+  {
+    "file": "model/assets/loop_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/loop_material_1_2.obj",
+    "source_sha256": "db034761ff3513b25543727b3e83a8cb82281d8c61fe878497b8eb378ab9dcb8",
+    "published_sha256": "db034761ff3513b25543727b3e83a8cb82281d8c61fe878497b8eb378ab9dcb8",
+    "bytes": 72441,
+    "changes": []
+  },
+  {
+    "file": "model/assets/loop_material_6_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/loop_material_6_2.obj",
+    "source_sha256": "4c9e59d3acb2364f36516fc65ff6eae090c6ee1ec14785fc1751a9a4e3a49222",
+    "published_sha256": "4c9e59d3acb2364f36516fc65ff6eae090c6ee1ec14785fc1751a9a4e3a49222",
+    "bytes": 161848,
+    "changes": []
+  },
+  {
+    "file": "model/assets/neck_fold_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/neck_fold_material_0_2.obj",
+    "source_sha256": "7ef79e3059068dfe088de0cf1ee36326335306a60c293d6478dd2b81100cc0f0",
+    "published_sha256": "7ef79e3059068dfe088de0cf1ee36326335306a60c293d6478dd2b81100cc0f0",
+    "bytes": 900673,
+    "changes": []
+  },
+  {
+    "file": "model/assets/neck_fold_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/neck_fold_material_1_2.obj",
+    "source_sha256": "9a1f9c83026112776b07aac57da092fb43f76c2b4d94e58d65c6f8c87fea173e",
+    "published_sha256": "9a1f9c83026112776b07aac57da092fb43f76c2b4d94e58d65c6f8c87fea173e",
+    "bytes": 1593862,
+    "changes": []
+  },
+  {
+    "file": "model/assets/neck_fold_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/neck_fold_material_2_2.obj",
+    "source_sha256": "04b11287175fae9e363415977f22c35bcc5aa5b0b40cc953a2ff9909861181d0",
+    "published_sha256": "04b11287175fae9e363415977f22c35bcc5aa5b0b40cc953a2ff9909861181d0",
+    "bytes": 299356,
+    "changes": []
+  },
+  {
+    "file": "model/assets/torso_pitch_material_0_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/torso_pitch_material_0_2.obj",
+    "source_sha256": "640af60b31def03601c1ea4cf23cefdef7bdfc7e7cf923b10075c4dbfd1ddc91",
+    "published_sha256": "640af60b31def03601c1ea4cf23cefdef7bdfc7e7cf923b10075c4dbfd1ddc91",
+    "bytes": 216797,
+    "changes": []
+  },
+  {
+    "file": "model/assets/torso_pitch_material_1_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/torso_pitch_material_1_2.obj",
+    "source_sha256": "5feec2eef5891ae6fea18d12418ca7c5fc14efc7d2750775128ac7767503d518",
+    "published_sha256": "5feec2eef5891ae6fea18d12418ca7c5fc14efc7d2750775128ac7767503d518",
+    "bytes": 375060,
+    "changes": []
+  },
+  {
+    "file": "model/assets/torso_pitch_material_2_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/torso_pitch_material_2_2.obj",
+    "source_sha256": "38bcc0b4233de7bae187676767563c75c43e3e4ccacb0bee90a7774c05f667d1",
+    "published_sha256": "38bcc0b4233de7bae187676767563c75c43e3e4ccacb0bee90a7774c05f667d1",
+    "bytes": 217961,
+    "changes": []
+  },
+  {
+    "file": "model/assets/torso_pitch_material_5_1.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/torso_pitch_material_5_1.obj",
+    "source_sha256": "13e7ed3c5fc2e130dbf01552864e5d41180d0dfd7616f60b2902226ff9b8da8c",
+    "published_sha256": "13e7ed3c5fc2e130dbf01552864e5d41180d0dfd7616f60b2902226ff9b8da8c",
+    "bytes": 141155,
+    "changes": []
+  },
+  {
+    "file": "model/assets/torso_pitch_material_6_1.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/torso_pitch_material_6_1.obj",
+    "source_sha256": "02c4570dcec78022522451509db16dc02553daac7607f0a62d7981ceaa7ea055",
+    "published_sha256": "02c4570dcec78022522451509db16dc02553daac7607f0a62d7981ceaa7ea055",
+    "bytes": 71398,
+    "changes": []
+  },
+  {
+    "file": "model/assets/torso_pitch_material_9_2.obj",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/assets/torso_pitch_material_9_2.obj",
+    "source_sha256": "3c09120b6af7d9089aef41de1fb91912f884612fc5fbe1b78c7cc32da3dbb0b3",
+    "published_sha256": "3c09120b6af7d9089aef41de1fb91912f884612fc5fbe1b78c7cc32da3dbb0b3",
+    "bytes": 232174,
+    "changes": []
+  },
+  {
+    "file": "model/blender_export.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/blender_export.json",
+    "source_sha256": "24fbc48f3333e15cce574672b97b73e904336a964b58f8723cc5530af36bc3e1",
+    "published_sha256": "174727d4cb479de73d0e9c2108bed59df3a42d89d6fe55d4f4b71a210812e39d",
+    "bytes": 2383089,
+    "changes": [
+      "Replaced private absolute metadata path; JSON formatting normalized"
+    ]
+  },
+  {
+    "file": "model/model_info.json",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/model_info.json",
+    "source_sha256": "ff94c694052843572bd95b6da0a3415588907a3c80f1586c16ba64712510586d",
+    "published_sha256": "3ec7fdd030bab51c6d248a6c5bff3310e66149437955271fcff23b321fdb539e",
+    "bytes": 1175,
+    "changes": [
+      "Replaced private absolute metadata path; JSON formatting normalized"
+    ]
+  },
+  {
+    "file": "model/scene.xml",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/model/scene.xml",
+    "source_sha256": "28937e3e89c23b45dd9dac7c23c526933dd9a4b9b3904f66969ab011d8b8e145",
+    "published_sha256": "28937e3e89c23b45dd9dac7c23c526933dd9a4b9b3904f66969ab011d8b8e145",
+    "bytes": 1313706,
+    "changes": []
+  },
+  {
+    "file": "probe_stand.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/probe_stand.py",
+    "source_sha256": "74229f2405db53b676f2716ce24c2810355d0d965384b7d3b2e362998c9a4fcc",
+    "published_sha256": "74229f2405db53b676f2716ce24c2810355d0d965384b7d3b2e362998c9a4fcc",
+    "bytes": 740,
+    "changes": []
+  },
+  {
+    "file": "README.md",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/README.md",
+    "source_sha256": "f0e9b939e91f84dc44a0fd636ffb5d4f7793889a6134b522471e03bc2c6e8af6",
+    "published_sha256": "f0e9b939e91f84dc44a0fd636ffb5d4f7793889a6134b522471e03bc2c6e8af6",
+    "bytes": 3280,
+    "changes": []
+  },
+  {
+    "file": "render_sim.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/render_sim.py",
+    "source_sha256": "3af7d11b801fc519a14ce018e328966d7b950e4976d761e47a552f095289db8e",
+    "published_sha256": "3af7d11b801fc519a14ce018e328966d7b950e4976d761e47a552f095289db8e",
+    "bytes": 962,
+    "changes": []
+  },
+  {
+    "file": "run.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/run.py",
+    "source_sha256": "6b65e66043e032922634724dede540608c0886d87bf1e9e2c14895556dff1171",
+    "published_sha256": "6b65e66043e032922634724dede540608c0886d87bf1e9e2c14895556dff1171",
+    "bytes": 619,
+    "changes": []
+  },
+  {
+    "file": "runtime.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/runtime.py",
+    "source_sha256": "51e4833ef97b7b99801f8976655440a6752e6e822e7968c62fca54292bdd5400",
+    "published_sha256": "51e4833ef97b7b99801f8976655440a6752e6e822e7968c62fca54292bdd5400",
+    "bytes": 4903,
+    "changes": []
+  },
+  {
+    "file": "test_integration.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/test_integration.py",
+    "source_sha256": "42f92cd68d0f26d2fd7a0d7a6494443839b06c3bf51d84ffa8cfccb01baff3d2",
+    "published_sha256": "42f92cd68d0f26d2fd7a0d7a6494443839b06c3bf51d84ffa8cfccb01baff3d2",
+    "bytes": 2105,
+    "changes": []
+  },
+  {
+    "file": "verify_motion.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/verify_motion.py",
+    "source_sha256": "407186cbc345c93f287f464f4cbb23f097fa94591968e498d6245770e10b6ea1",
+    "published_sha256": "407186cbc345c93f287f464f4cbb23f097fa94591968e498d6245770e10b6ea1",
+    "bytes": 4222,
+    "changes": []
+  },
+  {
+    "file": "viewer.py",
+    "archive_entry": "Portfolio/robot-simulation/curved_sim/viewer.py",
+    "source_sha256": "7b7aba9f6521bf1deb46f740ce80bec977fc03456dd1b5f6db278e7f88d7821a",
+    "published_sha256": "7b7aba9f6521bf1deb46f740ce80bec977fc03456dd1b5f6db278e7f88d7821a",
+    "bytes": 6471,
+    "changes": []
+  }
+]

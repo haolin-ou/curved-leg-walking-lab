@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-03T11:24:09.463436+00:00",
+  "python": "3.11.15",
+  "mujoco": "3.10.0",
+  "numpy": "2.3.5",
+  "integration_tests_passed": 4,
+  "scenario_flags": {
+    "standing": true,
+    "walking_trial": true,
+    "crouch": true,
+    "fold": false,
+    "unfold": true,
+    "roll_trial": false
+  },
+  "all_report_values_equal_historical_report": true,
+  "scene_sha256": "28937e3e89c23b45dd9dac7c23c526933dd9a4b9b3904f66969ab011d8b8e145",
+  "output_isolation": "Original measurement script executed with only its ART output directory redirected to a separate local work directory. Original runtime, model and historical output files were unchanged.",
+  "scope": "Six short flat-ground dynamics trials; no hardware, training, rendering or long-run robustness test."
+}

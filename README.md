@@ -61,3 +61,17 @@ The [early baseline evidence](evidence/early-curved-baseline/) preserves the pre
 ![Historical early folding pose](evidence/early-curved-baseline/simulation_fold.png)
 
 All six stored traces, their report, three historical screenshots and the original measurement script are retained unchanged with archive hashes. Run `python evidence/early-curved-baseline/verify_recorded_metrics.py` to check hashes and recompute 10 stored metrics for each scenario (60 comparisons). These checks passed on 2026-12-03. They do not rerun dynamics or establish hardware performance. The archived `verify_motion.py` documents measurement criteria and requires its original `curved_sim` runtime/model; it is not an entry point for the revised model in this repository. Displacement and final velocity cannot be independently recovered exactly from the stored samples alone and are quoted from the original report.
+
+## Run the recovered early prototype independently
+
+`experiments/early-curved/` now includes the recovered 10-actuator runtime, MJCF scene, 51 source OBJ meshes, Blender export metadata, original tests and historical trial outputs. `source-manifest.json` records 75 archive files; two private metadata paths were replaced with portable names. Five redundant launch/output logs are omitted. The prebuilt scene hash matches the historical motion report. The preceding compact evidence folder remains an unchanged record of the initial recovery.
+
+Using the same Python dependencies as this repository, run:
+
+```console
+python experiments/early-curved/test_integration.py
+```
+
+All four original integration tests passed on 2026-12-03. The original six-scenario `verify_motion.py` was also rerun with its output directory redirected outside the repository to preserve the historical records. All report values exactly matched the historical JSON: standing, the permissive short forward trial, crouching and unfolding met their original criteria; **folding and rolling still failed**. See [fresh motion results](evidence/current/early-curved-motion.json) and [validation details](evidence/current/early-curved-validation.json). A passing short forward trial does not overturn the leg-rank and foot-clearance limitations described above.
+
+To repeat the motion trials, copy `experiments/early-curved/` into a scratch directory, then run `python verify_motion.py` inside that copy; it writes `artifacts/`. Inspect the six `passed` fields: the original script returns a successful process exit even when an action fails. The original README inside this snapshot is historical documentation. Interactive viewing and rebuilding from Blender have not been revalidated; the exporter expects the original sibling Blender source layout. This recovered prebuilt runtime is separate from the improved 14-actuator walking controller.
